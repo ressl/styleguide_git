@@ -236,3 +236,11 @@ The Code is licensed under the [GNU Affero General Public License v3.0](LICENSE)
 * [slashsBin](https://github.com/slashsBin) and his [styleguide-git-commit-message](https://github.com/slashsBin/styleguide-git-commit-message)
 * [PurpleBooth](https://gist.github.com/PurpleBooth) and his [README-Template.md](https://gist.github.com/PurpleBooth/109311bb0361f32d87a2)
 * [Coraline Ada Ehmke](https://www.contributor-covenant.org) and his [Contributor Covenant Code of Conduct](http://contributor-covenant.org/version/1/4/)
+
+---
+
+<!-- ressl-footer -->
+**Robert Ressl** · [ressl.ch](https://ressl.ch) · [@ressl](https://github.com/ressl)
+
+If this project is useful to you, consider supporting development: [Buy Me a Coffee](https://buymeacoffee.com/ressl).
+
