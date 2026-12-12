@@ -1,4 +1,10 @@
-# Git StyleGuide
+# Git style guide
+
+My 2018 Git conventions and templates for project documentation.
+
+> **Archived.** This project is preserved for reference and is no longer maintained.
+
+See also my [related Ansible guide](https://github.com/ressl/styleguide_ansible).
 
 ## TOC
 - [About](#about)
@@ -211,9 +217,9 @@ ssb   cv25519 2018-02-26 [E] [expires: 2022-02-25]
 
 Please read [CONTRIBUTING](CONTRIBUTING.md) for details on our code of conduct, and the process for submitting pull requests to us.
 
-[Ask](https://github.com/safematix/styleguide_git/issues) to Be [Creative](https://www.emojicopy.com/)!
+[Ask](https://github.com/ressl/styleguide_git/issues) to Be [Creative](https://www.emojicopy.com/)!
 
-To add a new Emoji to the list: [Create an Issue](https://github.com/safematix/styleguide_git/issues).
+To add a new Emoji to the list: [Create an Issue](https://github.com/ressl/styleguide_git/issues).
 
 ## Versioning
 
@@ -225,7 +231,7 @@ To add a new Emoji to the list: [Create an Issue](https://github.com/safematix/s
 
 ## Authors
 
-* **Robert Ressl** - *Initial work & improvement* - [Robert Ressl](https://github.com/safematix)
+* **Robert Ressl** - *Initial work & improvement* - [Robert Ressl](https://github.com/ressl)
 
 ## License
 
